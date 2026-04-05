@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="FoodBridge – Connecting food donors with communities in need, reducing food waste and fighting hunger."/>
+  <title>FoodBridge – Fight Food Waste, Feed Lives</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <i class="fas fa-leaf"></i>
+      <span>FoodBridge</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="distribution.html">Distribution Map</a></li>
+      <li><a href="needs.html">Food Needs</a></li>
+      <li><a href="donors.html">Donors</a></li>
+      <li><a href="donate.html" class="btn-nav">Donate Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-bg-orbs">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <i class="fas fa-seedling"></i> Zero Hunger Initiative 2025
+    </div>
+    <h1 class="hero-title">
+      Turning <span class="gradient-text">Waste</span> Into<br/>
+      <span class="gradient-text">Nourishment</span>
+    </h1>
+    <p class="hero-subtitle">
+      Every day, millions of tons of food go to waste while millions go hungry.
+      FoodBridge connects surplus food with communities in need — one meal at a time.
+    </p>
+    <div class="hero-actions">
+      <a href="donate.html" class="btn-primary" id="hero-donate-btn">
+        <i class="fas fa-heart"></i> Donate Food
+      </a>
+      <a href="needs.html" class="btn-secondary" id="hero-needs-btn">
+        <i class="fas fa-map-marker-alt"></i> Find Need Areas
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-card">
+        <span class="stat-num" data-target="12450">0</span>
+        <span class="stat-label">Meals Delivered</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-target="340">0</span>
+        <span class="stat-label">Active Donors</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-target="58">0</span>
+        <span class="stat-label">Communities Served</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-target="920">0</span>
+        <span class="stat-label">Tons Food Saved</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-image-wrap">
+    <div class="hero-image-card">
+      <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&q=80" alt="Community food distribution" class="hero-img"/>
+      <div class="hero-img-badge">
+        <i class="fas fa-check-circle"></i>
+        <span>Live Distributions Today</span>
+        <strong>24 Active</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section class="section how-it-works">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">How It Works</span>
+      <h2>Simple Steps to <span class="gradient-text">Make a Difference</span></h2>
+      <p>Our platform makes it easy to donate, distribute, and receive surplus food efficiently.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card" data-delay="0">
+        <div class="step-icon" style="--icon-color: #f97316;">
+          <i class="fas fa-hand-holding-heart"></i>
+        </div>
+        <div class="step-number">01</div>
+        <h3>Register as a Donor</h3>
+        <p>Restaurants, hotels, events, and individuals register their surplus food with details about quantity and location.</p>
+        <a href="donate.html" class="step-link">Start Donating <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="step-card" data-delay="100">
+        <div class="step-icon" style="--icon-color: #22c55e;">
+          <i class="fas fa-map-marked-alt"></i>
+        </div>
+        <div class="step-number">02</div>
+        <h3>Smart Distribution</h3>
+        <p>Our system matches available food with nearby communities in need, optimizing routes for maximum impact.</p>
+        <a href="distribution.html" class="step-link">View Map <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="step-card" data-delay="200">
+        <div class="step-icon" style="--icon-color: #8b5cf6;">
+          <i class="fas fa-users"></i>
+        </div>
+        <div class="step-number">03</div>
+        <h3>Communities Fed</h3>
+        <p>Volunteers pick up and deliver food to shelters, orphanages, old-age homes, and underserved neighborhoods.</p>
+        <a href="needs.html" class="step-link">See Needs <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="step-card" data-delay="300">
+        <div class="step-icon" style="--icon-color: #ec4899;">
+          <i class="fas fa-chart-line"></i>
+        </div>
+        <div class="step-number">04</div>
+        <h3>Track Impact</h3>
+        <p>Donors receive real-time updates on how their contribution made a difference in someone's life.</p>
+        <a href="donors.html" class="step-link">View Donors <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LIVE FEED ===== -->
+<section class="section live-feed-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Live Activity</span>
+      <h2>What's Happening <span class="gradient-text">Right Now</span></h2>
+    </div>
+    <div class="feed-grid">
+      <div class="feed-card urgent">
+        <div class="feed-card-header">
+          <span class="feed-badge urgent-badge"><i class="fas fa-exclamation-circle"></i> Urgent Need</span>
+          <span class="feed-time"><i class="fas fa-clock"></i> 10 mins ago</span>
+        </div>
+        <h4>Dharavi Community Center</h4>
+        <p>Urgent need for cooked meals – 150 families waiting</p>
+        <div class="feed-meta">
+          <span><i class="fas fa-map-marker-alt"></i> Mumbai, Maharashtra</span>
+          <span><i class="fas fa-users"></i> ~600 people</span>
+        </div>
+        <a href="needs.html" class="feed-action">Respond Now</a>
+      </div>
+
+      <div class="feed-card donation">
+        <div class="feed-card-header">
+          <span class="feed-badge donation-badge"><i class="fas fa-gift"></i> New Donation</span>
+          <span class="feed-time"><i class="fas fa-clock"></i> 25 mins ago</span>
+        </div>
+        <h4>Taj Hotel, Connaught Place</h4>
+        <p>250 kg of fresh food available for pickup</p>
+        <div class="feed-meta">
+          <span><i class="fas fa-map-marker-alt"></i> New Delhi</span>
+          <span><i class="fas fa-box"></i> 250 kg</span>
+        </div>
+        <a href="distribution.html" class="feed-action">Arrange Pickup</a>
+      </div>
+
+      <div class="feed-card success">
+        <div class="feed-card-header">
+          <span class="feed-badge success-badge"><i class="fas fa-check-circle"></i> Delivered</span>
+          <span class="feed-time"><i class="fas fa-clock"></i> 1 hr ago</span>
+        </div>
+        <h4>Children's Shelter, Kolkata</h4>
+        <p>350 meals successfully delivered by volunteers</p>
+        <div class="feed-meta">
+          <span><i class="fas fa-map-marker-alt"></i> Kolkata, WB</span>
+          <span><i class="fas fa-smile"></i> 350 fed</span>
+        </div>
+        <a href="donors.html" class="feed-action">View Details</a>
+      </div>
+
+      <div class="feed-card donation">
+        <div class="feed-card-header">
+          <span class="feed-badge donation-badge"><i class="fas fa-gift"></i> New Donation</span>
+          <span class="feed-time"><i class="fas fa-clock"></i> 2 hrs ago</span>
+        </div>
+        <h4>ITC Royal Bengal, Event Surplus</h4>
+        <p>180 kg of catering food needs pickup today</p>
+        <div class="feed-meta">
+          <span><i class="fas fa-map-marker-alt"></i> Bengaluru, KA</span>
+          <span><i class="fas fa-box"></i> 180 kg</span>
+        </div>
+        <a href="distribution.html" class="feed-action">Arrange Pickup</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== IMPACT NUMBERS ===== -->
+<section class="section impact-section">
+  <div class="impact-bg"></div>
+  <div class="container">
+    <div class="impact-grid">
+      <div class="impact-text">
+        <span class="section-tag">Our Impact</span>
+        <h2>Together We're <span class="gradient-text">Changing Lives</span></h2>
+        <p>Since 2023, FoodBridge has been at the forefront of fighting food waste and hunger. Every donated meal, every volunteer trip, every act of kindness adds up to something extraordinary.</p>
+        <ul class="impact-list">
+          <li><i class="fas fa-check"></i> Over 12,000 meals redistributed every month</li>
+          <li><i class="fas fa-check"></i> Partnerships with 200+ restaurants and hotels</li>
+          <li><i class="fas fa-check"></i> 58 cities covered across India</li>
+          <li><i class="fas fa-check"></i> Zero food wasted from partnered donors</li>
+        </ul>
+        <a href="donors.html" class="btn-primary" id="impact-donors-btn">
+          <i class="fas fa-users"></i> Meet Our Donors
+        </a>
+      </div>
+      <div class="impact-cards">
+        <div class="impact-stat-card">
+          <div class="impact-icon" style="--c:#f97316"><i class="fas fa-utensils"></i></div>
+          <div>
+            <div class="impact-num">12,450+</div>
+            <div class="impact-label">Meals Per Month</div>
+          </div>
+        </div>
+        <div class="impact-stat-card">
+          <div class="impact-icon" style="--c:#22c55e"><i class="fas fa-truck"></i></div>
+          <div>
+            <div class="impact-num">920 Tons</div>
+            <div class="impact-label">Food Waste Prevented</div>
+          </div>
+        </div>
+        <div class="impact-stat-card">
+          <div class="impact-icon" style="--c:#8b5cf6"><i class="fas fa-city"></i></div>
+          <div>
+            <div class="impact-num">58 Cities</div>
+            <div class="impact-label">Active Network</div>
+          </div>
+        </div>
+        <div class="impact-stat-card">
+          <div class="impact-icon" style="--c:#ec4899"><i class="fas fa-hand-holding-heart"></i></div>
+          <div>
+            <div class="impact-num">1,200+</div>
+            <div class="impact-label">Volunteers</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="section cta-section">
+  <div class="container">
+    <div class="cta-card">
+      <div class="cta-orb cta-orb1"></div>
+      <div class="cta-orb cta-orb2"></div>
+      <div class="cta-content">
+        <h2>Ready to Make a <span class="gradient-text">Difference?</span></h2>
+        <p>Join thousands of donors and volunteers fighting food waste today.</p>
+        <div class="cta-actions">
+          <a href="donate.html" class="btn-primary" id="cta-donate-btn">
+            <i class="fas fa-heart"></i> Donate Food Now
+          </a>
+          <a href="distribution.html" class="btn-outline" id="cta-map-btn">
+            <i class="fas fa-map"></i> View Live Map
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <i class="fas fa-leaf"></i><span>FoodBridge</span>
+        </a>
+        <p>Connecting surplus food with communities in need. Together, we eliminate food waste and hunger.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="distribution.html">Distribution Map</a></li>
+          <li><a href="needs.html">Food Needs</a></li>
+          <li><a href="donors.html">Our Donors</a></li>
+          <li><a href="donate.html">Donate Food</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Volunteer Guide</a></li>
+          <li><a href="#">Partner With Us</a></li>
+          <li><a href="#">Impact Reports</a></li>
+          <li><a href="#">News & Updates</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-envelope"></i> help@foodbridge.org</p>
+        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+        <p><i class="fas fa-map-marker-alt"></i> 12 Green Lane, New Delhi, India</p>
+        <p class="emergency"><i class="fas fa-exclamation-triangle"></i> Emergency: +91 800-FOOD-AID</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 FoodBridge. All rights reserved. | Made with <i class="fas fa-heart" style="color:#f97316"></i> to fight hunger.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

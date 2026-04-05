@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Donate Food via FoodBridge – Register as a food donor and help feed communities in need across India."/>
+  <title>Donate Food – FoodBridge</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo"><i class="fas fa-leaf"></i><span>FoodBridge</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="distribution.html">Distribution Map</a></li>
+      <li><a href="needs.html">Food Needs</a></li>
+      <li><a href="donors.html">Donors</a></li>
+      <li><a href="donate.html" class="btn-nav active">Donate Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="section-tag"><i class="fas fa-heart"></i> Make a Difference</span>
+    <h1>Donate <span class="gradient-text">Surplus Food</span></h1>
+    <p>Register your food donation and we'll match it with communities in need near you. Every kilogram counts.</p>
+  </div>
+</section>
+
+<section class="section" style="background:var(--bg);">
+  <div class="container">
+    <div class="donate-layout">
+
+      <!-- ── DONATE FORM -->
+      <div class="form-card">
+        <h2>Register Your <span class="gradient-text">Donation</span></h2>
+        <p>Fill out the details below. Our team will contact you within 30 minutes to arrange pickup.</p>
+
+        <form id="donateForm" novalidate>
+
+          <div class="form-section-title">Your Details</div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="donorName">Full Name / Organization *</label>
+              <input type="text" id="donorName" name="donorName" placeholder="e.g. Raj Kumar / Hotel Taj" required/>
+            </div>
+            <div class="form-group">
+              <label for="donorType">Donor Type *</label>
+              <select id="donorType" name="donorType" required>
+                <option value="">Select Type</option>
+                <option value="individual">Individual</option>
+                <option value="restaurant">Restaurant / Café</option>
+                <option value="hotel">Hotel</option>
+                <option value="caterer">Caterer</option>
+                <option value="corporate">Corporate / Event</option>
+                <option value="ngo">NGO / Trust</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="donorPhone">Phone Number *</label>
+              <input type="tel" id="donorPhone" name="donorPhone" placeholder="+91 XXXXX XXXXX" required/>
+            </div>
+            <div class="form-group">
+              <label for="donorEmail">Email Address</label>
+              <input type="email" id="donorEmail" name="donorEmail" placeholder="you@example.com"/>
+            </div>
+          </div>
+
+          <div class="form-section-title">Food Details</div>
+
+          <div class="form-group">
+            <label>Food Type * <span style="color:var(--text-dim);font-weight:400;">(Select all that apply)</span></label>
+            <div class="food-type-grid">
+              <button type="button" class="food-type-btn" data-type="cooked_meals">
+                <i class="fas fa-utensils"></i> Cooked Meals
+              </button>
+              <button type="button" class="food-type-btn" data-type="dry_rations">
+                <i class="fas fa-box"></i> Dry Rations
+              </button>
+              <button type="button" class="food-type-btn" data-type="fruits_veg">
+                <i class="fas fa-apple-alt"></i> Fruits & Veg
+              </button>
+              <button type="button" class="food-type-btn" data-type="bakery">
+                <i class="fas fa-bread-slice"></i> Bakery Items
+              </button>
+              <button type="button" class="food-type-btn" data-type="dairy">
+                <i class="fas fa-glass-whiskey"></i> Dairy / Milk
+              </button>
+              <button type="button" class="food-type-btn" data-type="other_food">
+                <i class="fas fa-ellipsis-h"></i> Other
+              </button>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="quantity">Estimated Quantity *</label>
+              <input type="text" id="quantity" name="quantity" placeholder="e.g. 50 kg / 100 portions" required/>
+            </div>
+            <div class="form-group">
+              <label for="servings">Estimated Servings</label>
+              <input type="number" id="servings" name="servings" placeholder="e.g. 80"/>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="foodDescription">Food Description *</label>
+            <textarea id="foodDescription" name="foodDescription" placeholder="e.g. Leftover dal makhani, rice, roti from wedding reception. All freshly cooked today." rows="3" required></textarea>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="expiryTime">Food Best Before</label>
+              <input type="datetime-local" id="expiryTime" name="expiryTime"/>
+            </div>
+            <div class="form-group">
+              <label for="pickupBy">Pickup Deadline *</label>
+              <input type="datetime-local" id="pickupBy" name="pickupBy" required/>
+            </div>
+          </div>
+
+          <div class="form-section-title">Pickup Location</div>
+
+          <div class="form-group">
+            <label for="address">Full Address *</label>
+            <input type="text" id="address" name="address" placeholder="Street, Area, Landmark" required/>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="city">City *</label>
+              <select id="city" name="city" required>
+                <option value="">Select City</option>
+                <option>New Delhi</option>
+                <option>Mumbai</option>
+                <option>Bengaluru</option>
+                <option>Chennai</option>
+                <option>Kolkata</option>
+                <option>Hyderabad</option>
+                <option>Pune</option>
+                <option>Ahmedabad</option>
+                <option>Jaipur</option>
+                <option>Lucknow</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="pincode">PIN Code *</label>
+              <input type="text" id="pincode" name="pincode" placeholder="e.g. 110001" maxlength="6" required/>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contactInstructions">Pickup Instructions</label>
+            <textarea id="contactInstructions" name="contactInstructions" placeholder="e.g. Call on arrival. Food is packed in containers near the back door." rows="2"></textarea>
+          </div>
+
+          <div class="form-section-title">Additional Info</div>
+
+          <div class="form-group">
+            <label for="dietary">Dietary Notes</label>
+            <input type="text" id="dietary" name="dietary" placeholder="e.g. Vegetarian, No onion/garlic, Halal"/>
+          </div>
+
+          <div class="form-group" style="display:flex;align-items:flex-start;gap:12px;background:var(--bg);padding:16px;border-radius:var(--radius);border:1px solid var(--border);">
+            <input type="checkbox" id="consent" name="consent" required style="width:18px;height:18px;margin-top:2px;accent-color:var(--primary);"/>
+            <label for="consent" style="font-size:0.85rem;color:var(--text-muted);cursor:pointer;">
+              I confirm that the food is safe for consumption, freshly prepared or stored properly, and I take responsibility for its quality at the time of donation.
+            </label>
+          </div>
+
+          <button type="submit" class="submit-btn" id="submitDonation">
+            <i class="fas fa-leaf"></i> Submit Donation
+          </button>
+
+        </form>
+      </div>
+
+      <!-- ── SIDEBAR -->
+      <div class="donate-sidebar">
+
+        <!-- Why Donate -->
+        <div class="sidebar-card">
+          <h3><i class="fas fa-star" style="color:var(--primary);margin-right:8px;"></i>Why Donate With Us?</h3>
+          <div class="perks-list">
+            <div class="perk-item">
+              <div class="perk-icon" style="background:rgba(249,115,22,0.15);">🚚</div>
+              <div><h4>Free Pickup</h4><p>Our volunteers collect food from your doorstep at zero cost.</p></div>
+            </div>
+            <div class="perk-item">
+              <div class="perk-icon" style="background:rgba(34,197,94,0.15);">📊</div>
+              <div><h4>Impact Reports</h4><p>Receive updates with photos showing how your food helped.</p></div>
+            </div>
+            <div class="perk-item">
+              <div class="perk-icon" style="background:rgba(139,92,246,0.15);">🏅</div>
+              <div><h4>Recognition Badge</h4><p>Earn Gold/Platinum badges and appear in our Donor Hall of Fame.</p></div>
+            </div>
+            <div class="perk-item">
+              <div class="perk-icon" style="background:rgba(236,72,153,0.15);">📜</div>
+              <div><h4>Tax Certificate</h4><p>Receive 80G donation receipts for eligible food donations.</p></div>
+            </div>
+            <div class="perk-item">
+              <div class="perk-icon" style="background:rgba(6,182,212,0.15);">🌍</div>
+              <div><h4>Eco Impact</h4><p>Prevent methane emissions by saving food from landfills.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Donors -->
+        <div class="sidebar-card">
+          <h3><i class="fas fa-clock" style="color:var(--primary);margin-right:8px;"></i>Recent Donations</h3>
+          <div class="recent-donors-list">
+            <div class="rd-item">
+              <div class="rd-avatar">T</div>
+              <div class="rd-info"><h5>Taj Hotel, Delhi</h5><p>10 mins ago</p></div>
+              <span class="rd-amount">180 kg</span>
+            </div>
+            <div class="rd-item">
+              <div class="rd-avatar" style="background:linear-gradient(135deg,#22c55e,#06b6d4)">P</div>
+              <div class="rd-info"><h5>Priya Nair</h5><p>25 mins ago</p></div>
+              <span class="rd-amount">12 kg</span>
+            </div>
+            <div class="rd-item">
+              <div class="rd-avatar" style="background:linear-gradient(135deg,#8b5cf6,#ec4899)">I</div>
+              <div class="rd-info"><h5>ITC Royal Bengal</h5><p>1 hr ago</p></div>
+              <span class="rd-amount">250 kg</span>
+            </div>
+            <div class="rd-item">
+              <div class="rd-avatar" style="background:linear-gradient(135deg,#eab308,#f97316)">A</div>
+              <div class="rd-info"><h5>Arun Kumar</h5><p>2 hrs ago</p></div>
+              <span class="rd-amount">45 kg</span>
+            </div>
+            <div class="rd-item">
+              <div class="rd-avatar" style="background:linear-gradient(135deg,#ec4899,#8b5cf6)">M</div>
+              <div class="rd-info"><h5>MTR Bengaluru</h5><p>3 hrs ago</p></div>
+              <span class="rd-amount">90 kg</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Today's Needs -->
+        <div class="sidebar-card" style="background:linear-gradient(135deg,rgba(239,68,68,0.08),var(--card));border-color:rgba(239,68,68,0.25);">
+          <h3><i class="fas fa-exclamation-circle" style="color:#ef4444;margin-right:8px;"></i>Urgent Needs Today</h3>
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <div style="padding:12px;background:var(--bg);border-radius:var(--radius);border-left:3px solid #ef4444;">
+              <div style="font-size:0.85rem;font-weight:600;margin-bottom:4px;">Dharavi Center, Mumbai</div>
+              <div style="font-size:0.75rem;color:var(--text-muted);">⚠ 150 families – needs 300+ meals NOW</div>
+            </div>
+            <div style="padding:12px;background:var(--bg);border-radius:var(--radius);border-left:3px solid #ef4444;">
+              <div style="font-size:0.85rem;font-weight:600;margin-bottom:4px;">Women's Shelter, Kolkata</div>
+              <div style="font-size:0.75rem;color:var(--text-muted);">⚠ 75 people – dinner required tonight</div>
+            </div>
+            <div style="padding:12px;background:var(--bg);border-radius:var(--radius);border-left:3px solid var(--primary);">
+              <div style="font-size:0.85rem;font-weight:600;margin-bottom:4px;">Sneha Children's Home, Chennai</div>
+              <div style="font-size:0.75rem;color:var(--text-muted);">🕐 84 children – send food by 1pm</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SUCCESS MODAL -->
+<div class="modal-overlay" id="successModal">
+  <div class="modal-box">
+    <div class="modal-icon">
+      <i class="fas fa-check"></i>
+    </div>
+    <h3>Donation Registered! 🎉</h3>
+    <p>Thank you for your generosity! Our team will contact you within 30 minutes to arrange pickup. You're making a real difference!</p>
+    <div style="background:var(--bg);border-radius:var(--radius);padding:16px;margin-bottom:24px;text-align:left;">
+      <div style="font-size:0.82rem;color:var(--text-muted);margin-bottom:4px;">Your Reference ID</div>
+      <div style="font-family:'Outfit',sans-serif;font-size:1.2rem;font-weight:700;color:var(--primary);">#FB-2025-<span id="refId">00000</span></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <button class="btn-primary" id="modalClose" style="justify-content:center;">
+        <i class="fas fa-home"></i> Back to Home
+      </button>
+      <a href="donors.html" class="btn-secondary" style="justify-content:center;display:inline-flex;align-items:center;gap:10px;">
+        <i class="fas fa-users"></i> See Other Donors
+      </a>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><i class="fas fa-leaf"></i><span>FoodBridge</span></a>
+        <p>Connecting surplus food with communities in need.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-links"><h4>Quick Links</h4><ul>
+        <li><a href="index.html">Home</a></li><li><a href="distribution.html">Distribution Map</a></li>
+        <li><a href="needs.html">Food Needs</a></li><li><a href="donors.html">Our Donors</a></li>
+        <li><a href="donate.html">Donate Food</a></li>
+      </ul></div>
+      <div class="footer-links"><h4>Resources</h4><ul>
+        <li><a href="#">Volunteer Guide</a></li><li><a href="#">Partner With Us</a></li>
+        <li><a href="#">Impact Reports</a></li><li><a href="#">Contact Us</a></li>
+      </ul></div>
+      <div class="footer-contact"><h4>Contact</h4>
+        <p><i class="fas fa-envelope"></i> help@foodbridge.org</p>
+        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+        <p class="emergency"><i class="fas fa-exclamation-triangle"></i> Emergency: +91 800-FOOD-AID</p>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 FoodBridge. All rights reserved.</p></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // Generate reference ID on modal open
+  const donateForm = document.getElementById('donateForm');
+  const successModal = document.getElementById('successModal');
+  if (donateForm) {
+    donateForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const ref = Math.floor(10000 + Math.random() * 90000);
+      document.getElementById('refId').textContent = ref;
+      successModal.classList.add('active');
+    });
+  }
+  const modalClose = document.getElementById('modalClose');
+  if (modalClose) {
+    modalClose.addEventListener('click', () => {
+      window.location.href = 'index.html';
+    });
+  }
+  if (successModal) {
+    successModal.addEventListener('click', (e) => {
+      if (e.target === successModal) successModal.classList.remove('active');
+    });
+  }
+  // Multiple food type selection
+  document.querySelectorAll('.food-type-btn').forEach(btn => {
+    btn.addEventListener('click', () => btn.classList.toggle('selected'));
+  });
+</script>
+</body>
+</html>

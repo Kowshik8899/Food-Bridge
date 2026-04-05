@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="FoodBridge Donors – Meet our generous food donors: restaurants, hotels, individuals, and organizations fighting hunger."/>
+  <title>Our Donors – FoodBridge</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo"><i class="fas fa-leaf"></i><span>FoodBridge</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="distribution.html">Distribution Map</a></li>
+      <li><a href="needs.html">Food Needs</a></li>
+      <li><a href="donors.html" class="active">Donors</a></li>
+      <li><a href="donate.html" class="btn-nav">Donate Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="section-tag"><i class="fas fa-star"></i> Our Heroes</span>
+    <h1>Meet Our <span class="gradient-text">Food Donors</span></h1>
+    <p>These incredible individuals, restaurants, and organizations are leading the fight against food waste and hunger in India.</p>
+  </div>
+</section>
+
+<!-- ── STATS -->
+<section style="background:var(--bg2);padding:40px 0;">
+  <div class="container">
+    <div class="hero-stats">
+      <div class="stat-card fade-in"><span class="stat-num" data-target="340">0</span><span class="stat-label">Active Donors</span></div>
+      <div class="stat-card fade-in"><span class="stat-num" data-target="920">0</span><span class="stat-label">Tons Donated</span></div>
+      <div class="stat-card fade-in"><span class="stat-num" data-target="12450">0</span><span class="stat-label">Meals Provided</span></div>
+      <div class="stat-card fade-in"><span class="stat-num" data-target="58">0</span><span class="stat-label">Cities Reached</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FEATURED DONORS -->
+<section class="section" style="background:var(--bg);">
+  <div class="container">
+
+    <div class="section-header" style="margin-bottom:32px;">
+      <span class="section-tag">Hall of Fame</span>
+      <h2>Top <span class="gradient-text">Contributors</span></h2>
+    </div>
+
+    <!-- Featured 3 -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;margin-bottom:64px;">
+
+      <div class="donor-card" style="border:1px solid rgba(139,92,246,0.4);background:linear-gradient(135deg,rgba(139,92,246,0.05),var(--card))">
+        <div style="position:absolute;top:16px;right:16px;font-size:1.5rem;">👑</div>
+        <div class="donor-header">
+          <div class="donor-avatar-placeholder" style="background:linear-gradient(135deg,#8b5cf6,#ec4899);">T</div>
+          <div class="donor-info">
+            <h4>Taj Hotels Group</h4>
+            <div class="donor-type">Luxury Hotel Chain</div>
+          </div>
+          <span class="donor-badge badge-platinum">Platinum</span>
+        </div>
+        <div class="donor-stats">
+          <div class="d-stat"><span class="d-stat-num">4.2T</span><span class="d-stat-label">Donated</span></div>
+          <div class="d-stat"><span class="d-stat-num">3,800</span><span class="d-stat-label">Meals</span></div>
+          <div class="d-stat"><span class="d-stat-num">18</span><span class="d-stat-label">Branches</span></div>
+        </div>
+        <div class="donor-location"><i class="fas fa-map-marker-alt"></i>Pan India – 18 Hotel Branches</div>
+        <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:16px;line-height:1.6;">"Every meal we save is a life we touch. Taj Hotels is committed to zero food waste by 2026." — CSR Director</p>
+        <div class="donor-cta">
+          <div class="donor-social">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fas fa-globe"></i></a>
+          </div>
+          <a href="donate.html" class="btn-primary" style="padding:8px 20px;font-size:0.8rem;">Join Like Taj</a>
+        </div>
+      </div>
+
+      <div class="donor-card" style="border:1px solid rgba(234,179,8,0.4);background:linear-gradient(135deg,rgba(234,179,8,0.05),var(--card))">
+        <div style="position:absolute;top:16px;right:16px;font-size:1.5rem;">🥇</div>
+        <div class="donor-header">
+          <div class="donor-avatar-placeholder" style="background:linear-gradient(135deg,#f97316,#eab308);">R</div>
+          <div class="donor-info">
+            <h4>Rajesh Sharma</h4>
+            <div class="donor-type">Individual Super Donor</div>
+          </div>
+          <span class="donor-badge badge-gold">Gold</span>
+        </div>
+        <div class="donor-stats">
+          <div class="d-stat"><span class="d-stat-num">680kg</span><span class="d-stat-label">Donated</span></div>
+          <div class="d-stat"><span class="d-stat-num">1,200</span><span class="d-stat-label">Meals</span></div>
+          <div class="d-stat"><span class="d-stat-num">2yr</span><span class="d-stat-label">Member</span></div>
+        </div>
+        <div class="donor-location"><i class="fas fa-map-marker-alt"></i>New Delhi, India</div>
+        <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:16px;line-height:1.6;">"I started by donating Sunday leftovers. Now I cook extra every week specifically for FoodBridge families."</p>
+        <div class="donor-cta">
+          <div class="donor-social">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+          <a href="donate.html" class="btn-primary" style="padding:8px 20px;font-size:0.8rem;">Be Like Rajesh</a>
+        </div>
+      </div>
+
+      <div class="donor-card" style="border:1px solid rgba(34,197,94,0.4);background:linear-gradient(135deg,rgba(34,197,94,0.05),var(--card))">
+        <div style="position:absolute;top:16px;right:16px;font-size:1.5rem;">🥈</div>
+        <div class="donor-header">
+          <div class="donor-avatar-placeholder" style="background:linear-gradient(135deg,#22c55e,#06b6d4);">Z</div>
+          <div class="donor-info">
+            <h4>Zomato Foundation</h4>
+            <div class="donor-type">Corporate Foundation</div>
+          </div>
+          <span class="donor-badge badge-silver">Silver</span>
+        </div>
+        <div class="donor-stats">
+          <div class="d-stat"><span class="d-stat-num">2.1T</span><span class="d-stat-label">Donated</span></div>
+          <div class="d-stat"><span class="d-stat-num">8,400</span><span class="d-stat-label">Meals</span></div>
+          <div class="d-stat"><span class="d-stat-num">40+</span><span class="d-stat-label">Cities</span></div>
+        </div>
+        <div class="donor-location"><i class="fas fa-map-marker-alt"></i>40+ Cities Across India</div>
+        <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:16px;line-height:1.6;">"Feeding Forward is our promise. Every unclaimed order we recover goes directly to those in need."</p>
+        <div class="donor-cta">
+          <div class="donor-social">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fas fa-globe"></i></a>
+          </div>
+          <a href="donate.html" class="btn-primary" style="padding:8px 20px;font-size:0.8rem;">Partner Like Zomato</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── ALL DONORS -->
+    <div class="section-header" style="margin-bottom:32px;text-align:left;">
+      <h2>All <span class="gradient-text">Donors</span></h2>
+    </div>
+
+    <div class="donors-search">
+      <i class="fas fa-search search-icon"></i>
+      <input type="text" id="donorSearch" placeholder="Search donors by name…" aria-label="Search donors"/>
+    </div>
+
+    <div class="donors-grid">
+
+      <div class="donor-card">
+        <div class="donor-header">
+          <div class="donor-avatar-placeholder" style="background:linear-gradient(135deg,#f97316,#ec4899)">M</div>
+          <div class="donor-info"><h4>MTR Foods</h4><div class="donor-type">Restaurant Chain</div></div>
+          <span class="donor-badge badge-gold">Gold</span>
+        </div>
+        <div class="donor-stats">
+          <div class="d-stat"><span class="d-stat-num">480kg</span><span class="d-stat-label">Donated</span></div>
+          <div class="d-stat"><span class="d-stat-num">900</span><span class="d-stat-label">Meals</span></div>
+          <div class="d-stat"><span class="d-stat-num">3</span><span class="d-stat-label">Branches</span></div>
+        </div>
+        <div class="donor-location"><i class="fas fa-map-marker-alt"></i>Bengaluru, Karnataka</div>
+        <div class="donor-cta"><div class="donor-social"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fas fa-globe"></i></a></div><span style="font-size:0.75rem;color:var(--green)"><i class="fas fa-check-circle"></i> Verified</span></div>
+      </div>
+
+      <div class="donor-card">
+        <div class="donor-header">
+          <div class="donor-avatar-placeholder" style="background:linear-gradient(135deg,#8b5cf6,#06b6d4)">P</div>
+          <div class="donor-info"><h4>Priya Nair</h4><div class="donor-type">Home Cook & Volunteer</div></div>
+          <span class="donor-badge badge-silver">Silver</span>
+        </div>
+        <div class="donor-stats">
+          <div class="d-stat"><span class="d-stat-num">210kg</span><span class="d-stat-label">Donated</span></div>
+          <div class="d-stat"><span class="d-stat-num">420</span><span class="d-stat-label">Meals</span></div>
+          <div class="d-stat"><span class="d-stat-num">1yr</span><span class="d-stat-label">Member</span></div>
+        </div>
+        <div class="donor-location"><i class="fas fa-map-marker-alt"></i>Mumbai, Maharashtra</div>
+        <div class="donor-cta"><div class="donor-social"><a href="#"><i class="fab fa-instagram"></i></a></div><span style="font-size:0.75rem;color:var(--green)"><i class="fas fa-check-circle"></i> Verified</span></div>
+      </div>
+
+      <div class="donor-card">
+        <div class="donor-header">
+          <div class="donor-avatar-placeholder" style="background:linear-gradient(135deg,#ec4899,#f97316)">I</div>
+          <div class="donor-info"><h4>ITC Hotels</h4><div class="donor-type">Luxury Hotel Chain</div></div>
+          <span class="donor-badge badge-platinum">Platinum</span>
+        </div>
+        <div class="donor-stats">
+          <div class="d-stat"><span class="d-stat-num">1.8T</span><span class="d-stat-label">Donated</span></div>
+          <div class="d-stat"><span class="d-stat-num">5,200</span><span class="d-stat-label">Meals</span></div>
+          <div class="d-stat"><span class="d-stat-num">12</span><span class="d-stat-label">Branches</span></div>
+        </div>
+        <div class="donor-location"><i class="fas fa-map-marker-alt"></i>Pan India – 12 Hotels</div>
+        <div class="donor-cta"><div class="donor-social"><a href="#"><i class="fab fa-linkedin"></i></a><a href="#"><i class="fas fa-globe"></i></a></div><span style="font-size:0.75rem;color:var(--green)"><i class="fas fa-check-circle"></i> Verified</span></div>
+      </div>
+
+      <div class="donor-card">
+        <div class="donor-header">
+          <div class="donor-avatar-placeholder" style="background:linear-gradient(135deg,#22c55e,#f97316)">A</div>
+          <div class="donor-info"><h4>Arun Kumar</h4><div class="donor-type">Wedding Caterer</div></div>
+          <span class="donor-badge badge-gold">Gold</span>
+        </div>
+        <div class="donor-stats">
+          <div class="d-stat"><span class="d-stat-num">340kg</span><span class="d-stat-label">Donated</span></div>
+          <div class="d-stat"><span class="d-stat-num">680</span><span class="d-stat-label">Meals</span></div>
+          <div class="d-stat"><span class="d-stat-num">8mo</span><span class="d-stat-label">Member</span></div>
+        </div>
+        <div class="donor-location"><i class="fas fa-map-marker-alt"></i>Hyderabad, Telangana</div>
+        <div class="donor-cta"><div class="donor-social"><a href="#"><i class="fab fa-facebook"></i></a></div><span style="font-size:0.75rem;color:var(--green)"><i class="fas fa-check-circle"></i> Verified</span></div>
+      </div>
+
+      <div class="donor-card">
+        <div class="donor-header">
+          <div class="donor-avatar-placeholder" style="background:linear-gradient(135deg,#06b6d4,#8b5cf6)">S</div>
+          <div class="donor-info"><h4>Swiggy Cares</h4><div class="donor-type">Food Tech Company</div></div>
+          <span class="donor-badge badge-platinum">Platinum</span>
+        </div>
+        <div class="donor-stats">
+          <div class="d-stat"><span class="d-stat-num">1.2T</span><span class="d-stat-label">Donated</span></div>
+          <div class="d-stat"><span class="d-stat-num">6,100</span><span class="d-stat-label">Meals</span></div>
+          <div class="d-stat"><span class="d-stat-num">30+</span><span class="d-stat-label">Cities</span></div>
+        </div>
+        <div class="donor-location"><i class="fas fa-map-marker-alt"></i>30+ Cities India</div>
+        <div class="donor-cta"><div class="donor-social"><a href="#"><i class="fab fa-linkedin"></i></a><a href="#"><i class="fab fa-twitter"></i></a></div><span style="font-size:0.75rem;color:var(--green)"><i class="fas fa-check-circle"></i> Verified</span></div>
+      </div>
+
+      <div class="donor-card">
+        <div class="donor-header">
+          <div class="donor-avatar-placeholder" style="background:linear-gradient(135deg,#eab308,#f97316)">L</div>
+          <div class="donor-info"><h4>Lata Menon</h4><div class="donor-type">Retired Teacher & NGO</div></div>
+          <span class="donor-badge badge-silver">Silver</span>
+        </div>
+        <div class="donor-stats">
+          <div class="d-stat"><span class="d-stat-num">150kg</span><span class="d-stat-label">Donated</span></div>
+          <div class="d-stat"><span class="d-stat-num">300</span><span class="d-stat-label">Meals</span></div>
+          <div class="d-stat"><span class="d-stat-num">6mo</span><span class="d-stat-label">Member</span></div>
+        </div>
+        <div class="donor-location"><i class="fas fa-map-marker-alt"></i>Pune, Maharashtra</div>
+        <div class="donor-cta"><div class="donor-social"><a href="#"><i class="fab fa-facebook"></i></a></div><span style="font-size:0.75rem;color:var(--green)"><i class="fas fa-check-circle"></i> Verified</span></div>
+      </div>
+
+    </div>
+
+    <div style="text-align:center;margin-top:48px;">
+      <a href="donate.html" class="btn-primary"><i class="fas fa-plus-circle"></i> Become a Donor</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><i class="fas fa-leaf"></i><span>FoodBridge</span></a>
+        <p>Connecting surplus food with communities in need.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-links"><h4>Quick Links</h4><ul>
+        <li><a href="index.html">Home</a></li><li><a href="distribution.html">Distribution Map</a></li>
+        <li><a href="needs.html">Food Needs</a></li><li><a href="donors.html">Our Donors</a></li>
+        <li><a href="donate.html">Donate Food</a></li>
+      </ul></div>
+      <div class="footer-links"><h4>Resources</h4><ul>
+        <li><a href="#">Volunteer Guide</a></li><li><a href="#">Partner With Us</a></li>
+        <li><a href="#">Impact Reports</a></li><li><a href="#">Contact Us</a></li>
+      </ul></div>
+      <div class="footer-contact"><h4>Contact</h4>
+        <p><i class="fas fa-envelope"></i> help@foodbridge.org</p>
+        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+        <p class="emergency"><i class="fas fa-exclamation-triangle"></i> Emergency: +91 800-FOOD-AID</p>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 FoodBridge. All rights reserved.</p></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

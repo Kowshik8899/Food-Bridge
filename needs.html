@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Food Needs – View areas across India where food is urgently needed and help bridge the gap between donors and communities."/>
+  <title>Food Needs – FoodBridge</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo"><i class="fas fa-leaf"></i><span>FoodBridge</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="distribution.html">Distribution Map</a></li>
+      <li><a href="needs.html" class="active">Food Needs</a></li>
+      <li><a href="donors.html">Donors</a></li>
+      <li><a href="donate.html" class="btn-nav">Donate Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="section-tag"><i class="fas fa-exclamation-circle"></i> Food Needs</span>
+    <h1>Where Food is <span class="gradient-text">Needed Most</span></h1>
+    <p>These communities are currently in urgent need of food assistance. Your donation can make a direct, lifesaving impact.</p>
+  </div>
+</section>
+
+<!-- ── SUMMARY BANNER -->
+<section style="background:var(--bg2);padding:40px 0;">
+  <div class="container">
+    <div class="hero-stats">
+      <div class="stat-card fade-in">
+        <span class="stat-num" data-target="38">0</span>
+        <span class="stat-label">Active Need Areas</span>
+      </div>
+      <div class="stat-card fade-in">
+        <span class="stat-num" data-target="9200">0</span>
+        <span class="stat-label">People Need Food Today</span>
+      </div>
+      <div class="stat-card fade-in">
+        <span class="stat-num" data-target="7">0</span>
+        <span class="stat-label">Critical Emergencies</span>
+      </div>
+      <div class="stat-card fade-in">
+        <span class="stat-num" data-target="58">0</span>
+        <span class="stat-label">Cities Covered</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── NEEDS GRID -->
+<section class="section" style="background:var(--bg);">
+  <div class="container">
+    <div class="filters-bar">
+      <button class="filter-btn active" data-filter="all">All Needs</button>
+      <button class="filter-btn" data-filter="shelter">Shelters</button>
+      <button class="filter-btn" data-filter="orphanage">Orphanages</button>
+      <button class="filter-btn" data-filter="slum">Slums</button>
+      <button class="filter-btn" data-filter="oldage">Old-Age Homes</button>
+      <button class="filter-btn" data-filter="hospital">Hospitals</button>
+    </div>
+
+    <div class="needs-grid">
+
+      <!-- Card 1 -->
+      <div class="need-card" data-category="slum">
+        <div class="need-card-header">
+          <span style="font-size:2rem;">🏚️</span>
+          <span class="need-urgency critical">Critical</span>
+        </div>
+        <div class="need-card-body">
+          <h3>Dharavi Community Center</h3>
+          <p>150 families displaced after recent flooding urgently need cooked meals and dry rations. Children especially vulnerable.</p>
+          <div class="need-info">
+            <div class="need-info-item"><i class="fas fa-map-marker-alt"></i>Dharavi, Mumbai, Maharashtra</div>
+            <div class="need-info-item"><i class="fas fa-users"></i>~620 people including 180 children</div>
+            <div class="need-info-item"><i class="fas fa-utensils"></i>Cooked meals, rice, lentils urgently needed</div>
+            <div class="need-info-item"><i class="fas fa-clock"></i>Need: 3x daily meals</div>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-label">
+              <span>Fulfillment Progress</span>
+              <span>35%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-progress="35" style="width:0%"></div></div>
+          </div>
+          <a href="donate.html" class="btn-primary" style="width:100%;justify-content:center;font-size:0.88rem;padding:11px;">
+            <i class="fas fa-heart"></i> Respond to This Need
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="need-card" data-category="orphanage">
+        <div class="need-card-header">
+          <span style="font-size:2rem;">🧒</span>
+          <span class="need-urgency critical">Critical</span>
+        </div>
+        <div class="need-card-body">
+          <h3>Sneha Children's Home</h3>
+          <p>Government funding shortfall has left 84 children without proper nutrition for the past two weeks.</p>
+          <div class="need-info">
+            <div class="need-info-item"><i class="fas fa-map-marker-alt"></i>Velachery, Chennai, Tamil Nadu</div>
+            <div class="need-info-item"><i class="fas fa-users"></i>84 children (ages 3–16)</div>
+            <div class="need-info-item"><i class="fas fa-utensils"></i>Nutritious meals, milk, fruits needed</div>
+            <div class="need-info-item"><i class="fas fa-clock"></i>Ongoing – daily requirement</div>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-label"><span>Fulfillment Progress</span><span>20%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-progress="20" style="width:0%"></div></div>
+          </div>
+          <a href="donate.html" class="btn-primary" style="width:100%;justify-content:center;font-size:0.88rem;padding:11px;">
+            <i class="fas fa-heart"></i> Respond to This Need
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="need-card" data-category="shelter">
+        <div class="need-card-header">
+          <span style="font-size:2rem;">🏠</span>
+          <span class="need-urgency high">High</span>
+        </div>
+        <div class="need-card-body">
+          <h3>Aashray Night Shelter</h3>
+          <p>Night shelter for homeless individuals — currently serving 200+ people with inadequate food supply.</p>
+          <div class="need-info">
+            <div class="need-info-item"><i class="fas fa-map-marker-alt"></i>Sadar Bazaar, New Delhi</div>
+            <div class="need-info-item"><i class="fas fa-users"></i>210 homeless individuals</div>
+            <div class="need-info-item"><i class="fas fa-utensils"></i>Dinner and breakfast daily</div>
+            <div class="need-info-item"><i class="fas fa-clock"></i>Need: 6pm–8pm daily</div>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-label"><span>Fulfillment Progress</span><span>55%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-progress="55" style="width:0%"></div></div>
+          </div>
+          <a href="donate.html" class="btn-primary" style="width:100%;justify-content:center;font-size:0.88rem;padding:11px;">
+            <i class="fas fa-heart"></i> Respond to This Need
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="need-card" data-category="oldage">
+        <div class="need-card-header">
+          <span style="font-size:2rem;">👴</span>
+          <span class="need-urgency high">High</span>
+        </div>
+        <div class="need-card-body">
+          <h3>Asha Vriddhashram</h3>
+          <p>Old-age home housing 65 senior citizens, relying on community donations for all three daily meals.</p>
+          <div class="need-info">
+            <div class="need-info-item"><i class="fas fa-map-marker-alt"></i>Malad West, Mumbai</div>
+            <div class="need-info-item"><i class="fas fa-users"></i>65 senior citizens</div>
+            <div class="need-info-item"><i class="fas fa-utensils"></i>Soft foods, fruits, diabetic-friendly meals</div>
+            <div class="need-info-item"><i class="fas fa-clock"></i>Mon–Sun all meals</div>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-label"><span>Fulfillment Progress</span><span>62%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-progress="62" style="width:0%"></div></div>
+          </div>
+          <a href="donate.html" class="btn-primary" style="width:100%;justify-content:center;font-size:0.88rem;padding:11px;">
+            <i class="fas fa-heart"></i> Respond to This Need
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="need-card" data-category="hospital">
+        <div class="need-card-header">
+          <span style="font-size:2rem;">🏥</span>
+          <span class="need-urgency medium">Medium</span>
+        </div>
+        <div class="need-card-body">
+          <h3>Government Hospital – Patients' Kin</h3>
+          <p>Families of long-term patients who travel from villages and sleep on hospital premises need food assistance.</p>
+          <div class="need-info">
+            <div class="need-info-item"><i class="fas fa-map-marker-alt"></i>ESI Hospital, Hyderabad</div>
+            <div class="need-info-item"><i class="fas fa-users"></i>~130 people daily</div>
+            <div class="need-info-item"><i class="fas fa-utensils"></i>Rice, roti, vegetables</div>
+            <div class="need-info-item"><i class="fas fa-clock"></i>Lunch & Dinner</div>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-label"><span>Fulfillment Progress</span><span>48%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-progress="48" style="width:0%"></div></div>
+          </div>
+          <a href="donate.html" class="btn-primary" style="width:100%;justify-content:center;font-size:0.88rem;padding:11px;">
+            <i class="fas fa-heart"></i> Respond to This Need
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="need-card" data-category="slum">
+        <div class="need-card-header">
+          <span style="font-size:2rem;">🏗️</span>
+          <span class="need-urgency medium">Medium</span>
+        </div>
+        <div class="need-card-body">
+          <h3>Construction Worker Colony</h3>
+          <p>Over 300 migrant construction workers with minimal wages, often skipping meals to send money back home.</p>
+          <div class="need-info">
+            <div class="need-info-item"><i class="fas fa-map-marker-alt"></i>Whitefield, Bengaluru</div>
+            <div class="need-info-item"><i class="fas fa-users"></i>300+ migrant workers</div>
+            <div class="need-info-item"><i class="fas fa-utensils"></i>Hot lunch and dinner</div>
+            <div class="need-info-item"><i class="fas fa-clock"></i>Weekdays 12pm & 7pm</div>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-label"><span>Fulfillment Progress</span><span>30%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-progress="30" style="width:0%"></div></div>
+          </div>
+          <a href="donate.html" class="btn-primary" style="width:100%;justify-content:center;font-size:0.88rem;padding:11px;">
+            <i class="fas fa-heart"></i> Respond to This Need
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="need-card" data-category="shelter">
+        <div class="need-card-header">
+          <span style="font-size:2rem;">👩</span>
+          <span class="need-urgency critical">Critical</span>
+        </div>
+        <div class="need-card-body">
+          <h3>Women's Shelter – Kolkata</h3>
+          <p>Women fleeing domestic violence and their children housed here receive insufficient nutrition support.</p>
+          <div class="need-info">
+            <div class="need-info-item"><i class="fas fa-map-marker-alt"></i>Shyambazar, Kolkata</div>
+            <div class="need-info-item"><i class="fas fa-users"></i>45 women + 30 children</div>
+            <div class="need-info-item"><i class="fas fa-utensils"></i>3 nutritious meals daily</div>
+            <div class="need-info-item"><i class="fas fa-clock"></i>Immediate need</div>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-label"><span>Fulfillment Progress</span><span>15%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-progress="15" style="width:0%"></div></div>
+          </div>
+          <a href="donate.html" class="btn-primary" style="width:100%;justify-content:center;font-size:0.88rem;padding:11px;">
+            <i class="fas fa-heart"></i> Respond to This Need
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="need-card" data-category="orphanage">
+        <div class="need-card-header">
+          <span style="font-size:2rem;">🎓</span>
+          <span class="need-urgency high">High</span>
+        </div>
+        <div class="need-card-body">
+          <h3>Prayas Rural School – Midday Meal</h3>
+          <p>Government rural school with 280 tribal children receiving inadequate midday meals due to funding issues.</p>
+          <div class="need-info">
+            <div class="need-info-item"><i class="fas fa-map-marker-alt"></i>Nandurbar, Maharashtra</div>
+            <div class="need-info-item"><i class="fas fa-users"></i>280 tribal children</div>
+            <div class="need-info-item"><i class="fas fa-utensils"></i>Midday nutritious meal</div>
+            <div class="need-info-item"><i class="fas fa-clock"></i>School days 12pm–1pm</div>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-label"><span>Fulfillment Progress</span><span>40%</span></div>
+            <div class="progress-bar"><div class="progress-fill" data-progress="40" style="width:0%"></div></div>
+          </div>
+          <a href="donate.html" class="btn-primary" style="width:100%;justify-content:center;font-size:0.88rem;padding:11px;">
+            <i class="fas fa-heart"></i> Respond to This Need
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="text-align:center;margin-top:48px;">
+      <a href="donate.html" class="btn-primary"><i class="fas fa-plus-circle"></i> Submit a New Need</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><i class="fas fa-leaf"></i><span>FoodBridge</span></a>
+        <p>Connecting surplus food with communities in need.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-links"><h4>Quick Links</h4><ul>
+        <li><a href="index.html">Home</a></li><li><a href="distribution.html">Distribution Map</a></li>
+        <li><a href="needs.html">Food Needs</a></li><li><a href="donors.html">Our Donors</a></li>
+        <li><a href="donate.html">Donate Food</a></li>
+      </ul></div>
+      <div class="footer-links"><h4>Resources</h4><ul>
+        <li><a href="#">Volunteer Guide</a></li><li><a href="#">Partner With Us</a></li>
+        <li><a href="#">Impact Reports</a></li><li><a href="#">Contact Us</a></li>
+      </ul></div>
+      <div class="footer-contact"><h4>Contact</h4>
+        <p><i class="fas fa-envelope"></i> help@foodbridge.org</p>
+        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+        <p class="emergency"><i class="fas fa-exclamation-triangle"></i> Emergency: +91 800-FOOD-AID</p>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 FoodBridge. All rights reserved.</p></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
